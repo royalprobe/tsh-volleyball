@@ -1,0 +1,980 @@
+{
+ "format": "9",
+ "name": "U14-Turnier",
+ "datum": "2026-11-28",
+ "ort": "",
+ "beginn": "09:00",
+ "ende": "14:50",
+ "pause": null,
+ "erklaerung": "Im Finale spielen die zwei besten Mädchenteams. Reihung: Siege, direkter Vergleich, Ballpunkt-Differenz.",
+ "zeitraum": "9:00–15:00 Uhr",
+ "zurueck": {
+  "text": "TS Hohenems Volleyball",
+  "link": "https://www.ts-hohenems.at/sparten/volleyball/"
+ },
+ "jimdoKopfAusblenden": true,
+ "minuten": 25,
+ "modus": "Jeder gegen jeden, 1 Satz auf 25 – danach Finale",
+ "teams": {
+  "A1": "VC Dornbirn 1",
+  "A2": "VC Dornbirn 2",
+  "A3": "VC Dornbirn Jungs",
+  "A4": "TS Hohenems",
+  "A5": "SMS Nenzing",
+  "A6": "VC Montafon 1",
+  "A7": "VC Montafon 2",
+  "A8": "VC Egg",
+  "A9": "VC Wolfurt"
+ },
+ "spiele": [
+  {
+   "id": "S1",
+   "nr": 1,
+   "runde": 1,
+   "feld": 1,
+   "zeit": "09:00",
+   "bis": "09:25",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A1",
+   "gast": "A2",
+   "schiri": "A3",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    25,
+    21
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S2",
+   "nr": 2,
+   "runde": 1,
+   "feld": 2,
+   "zeit": "09:00",
+   "bis": "09:25",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A6",
+   "gast": "A7",
+   "schiri": "A9",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    25,
+    9
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S3",
+   "nr": 3,
+   "runde": 1,
+   "feld": 3,
+   "zeit": "09:00",
+   "bis": "09:25",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A4",
+   "gast": "A5",
+   "schiri": "A8",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    29,
+    27
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S4",
+   "nr": 4,
+   "runde": 2,
+   "feld": 1,
+   "zeit": "09:25",
+   "bis": "09:50",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A1",
+   "gast": "A3",
+   "schiri": "A2",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    19,
+    25
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S5",
+   "nr": 5,
+   "runde": 2,
+   "feld": 2,
+   "zeit": "09:25",
+   "bis": "09:50",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A7",
+   "gast": "A9",
+   "schiri": "A4",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    10,
+    25
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S6",
+   "nr": 6,
+   "runde": 2,
+   "feld": 3,
+   "zeit": "09:25",
+   "bis": "09:50",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A6",
+   "gast": "A8",
+   "schiri": "A5",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    22,
+    25
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S7",
+   "nr": 7,
+   "runde": 3,
+   "feld": 1,
+   "zeit": "09:50",
+   "bis": "10:15",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A2",
+   "gast": "A3",
+   "schiri": "A7",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    16,
+    25
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S8",
+   "nr": 8,
+   "runde": 3,
+   "feld": 2,
+   "zeit": "09:50",
+   "bis": "10:15",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A4",
+   "gast": "A9",
+   "schiri": "A6",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    25,
+    17
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S9",
+   "nr": 9,
+   "runde": 3,
+   "feld": 3,
+   "zeit": "09:50",
+   "bis": "10:15",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A5",
+   "gast": "A8",
+   "schiri": "A1",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    17,
+    25
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S10",
+   "nr": 10,
+   "runde": 4,
+   "feld": 1,
+   "zeit": "10:15",
+   "bis": "10:40",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A4",
+   "gast": "A7",
+   "schiri": "A3",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    23,
+    25
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S11",
+   "nr": 11,
+   "runde": 4,
+   "feld": 2,
+   "zeit": "10:15",
+   "bis": "10:40",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A2",
+   "gast": "A6",
+   "schiri": "A8",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    2,
+    25
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S12",
+   "nr": 12,
+   "runde": 4,
+   "feld": 3,
+   "zeit": "10:15",
+   "bis": "10:40",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A1",
+   "gast": "A5",
+   "schiri": "A9",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    9,
+    25
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S13",
+   "nr": 13,
+   "runde": 5,
+   "feld": 1,
+   "zeit": "10:40",
+   "bis": "11:05",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A3",
+   "gast": "A9",
+   "schiri": "A2",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    25,
+    21
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S14",
+   "nr": 14,
+   "runde": 5,
+   "feld": 2,
+   "zeit": "10:40",
+   "bis": "11:05",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A7",
+   "gast": "A8",
+   "schiri": "A4",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    9,
+    25
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S15",
+   "nr": 15,
+   "runde": 5,
+   "feld": 3,
+   "zeit": "10:40",
+   "bis": "11:05",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A1",
+   "gast": "A6",
+   "schiri": "A5",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    7,
+    25
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S16",
+   "nr": 16,
+   "runde": 6,
+   "feld": 1,
+   "zeit": "11:05",
+   "bis": "11:30",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A2",
+   "gast": "A5",
+   "schiri": "A7",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    10,
+    25
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S17",
+   "nr": 17,
+   "runde": 6,
+   "feld": 2,
+   "zeit": "11:05",
+   "bis": "11:30",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A3",
+   "gast": "A4",
+   "schiri": "A1",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    25,
+    23
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S18",
+   "nr": 18,
+   "runde": 6,
+   "feld": 3,
+   "zeit": "11:05",
+   "bis": "11:30",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A8",
+   "gast": "A9",
+   "schiri": "A6",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    25,
+    22
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S19",
+   "nr": 19,
+   "runde": 7,
+   "feld": 1,
+   "zeit": "11:30",
+   "bis": "11:55",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A5",
+   "gast": "A7",
+   "schiri": "A3",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    25,
+    13
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S20",
+   "nr": 20,
+   "runde": 7,
+   "feld": 3,
+   "zeit": "11:30",
+   "bis": "11:55",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A2",
+   "gast": "A4",
+   "schiri": "A8",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    16,
+    25
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S21",
+   "nr": 21,
+   "runde": 8,
+   "feld": 1,
+   "zeit": "11:55",
+   "bis": "12:20",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A6",
+   "gast": "A9",
+   "schiri": "A2",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    25,
+    8
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S22",
+   "nr": 22,
+   "runde": 8,
+   "feld": 3,
+   "zeit": "11:55",
+   "bis": "12:20",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A1",
+   "gast": "A8",
+   "schiri": "A4",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    10,
+    25
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S23",
+   "nr": 23,
+   "runde": 9,
+   "feld": 1,
+   "zeit": "12:20",
+   "bis": "12:45",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A1",
+   "gast": "A9",
+   "schiri": "A7",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    18,
+    25
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S24",
+   "nr": 24,
+   "runde": 9,
+   "feld": 3,
+   "zeit": "12:20",
+   "bis": "12:45",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A3",
+   "gast": "A5",
+   "schiri": "A6",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    22,
+    25
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S25",
+   "nr": 25,
+   "runde": 10,
+   "feld": 1,
+   "zeit": "12:45",
+   "bis": "13:10",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A3",
+   "gast": "A7",
+   "schiri": "A1",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    25,
+    15
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S26",
+   "nr": 26,
+   "runde": 10,
+   "feld": 2,
+   "zeit": "12:45",
+   "bis": "13:10",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A2",
+   "gast": "A8",
+   "schiri": "A5",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    8,
+    25
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S27",
+   "nr": 27,
+   "runde": 10,
+   "feld": 3,
+   "zeit": "12:45",
+   "bis": "13:10",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A4",
+   "gast": "A6",
+   "schiri": "A9",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    21,
+    25
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S28",
+   "nr": 28,
+   "runde": 11,
+   "feld": 1,
+   "zeit": "13:10",
+   "bis": "13:35",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A1",
+   "gast": "A4",
+   "schiri": "A7",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    15,
+    25
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S29",
+   "nr": 29,
+   "runde": 11,
+   "feld": 2,
+   "zeit": "13:10",
+   "bis": "13:35",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A5",
+   "gast": "A6",
+   "schiri": "A3",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    25,
+    15
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S30",
+   "nr": 30,
+   "runde": 11,
+   "feld": 3,
+   "zeit": "13:10",
+   "bis": "13:35",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A2",
+   "gast": "A9",
+   "schiri": "A8",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    17,
+    25
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S31",
+   "nr": 31,
+   "runde": 12,
+   "feld": 1,
+   "zeit": "13:35",
+   "bis": "14:00",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A1",
+   "gast": "A7",
+   "schiri": "A2",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    25,
+    12
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S32",
+   "nr": 32,
+   "runde": 12,
+   "feld": 2,
+   "zeit": "13:35",
+   "bis": "14:00",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A3",
+   "gast": "A8",
+   "schiri": "A6",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    16,
+    25
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S33",
+   "nr": 33,
+   "runde": 12,
+   "feld": 3,
+   "zeit": "13:35",
+   "bis": "14:00",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A5",
+   "gast": "A9",
+   "schiri": "A4",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    25,
+    13
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S34",
+   "nr": 34,
+   "runde": 13,
+   "feld": 1,
+   "zeit": "14:00",
+   "bis": "14:25",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A2",
+   "gast": "A7",
+   "schiri": "A1",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    19,
+    25
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S35",
+   "nr": 35,
+   "runde": 13,
+   "feld": 2,
+   "zeit": "14:00",
+   "bis": "14:25",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A3",
+   "gast": "A6",
+   "schiri": "A5",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    18,
+    25
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S36",
+   "nr": 36,
+   "runde": 13,
+   "feld": 3,
+   "zeit": "14:00",
+   "bis": "14:25",
+   "phase": "gruppe",
+   "titel": "Gruppe A",
+   "heim": "A4",
+   "gast": "A8",
+   "schiri": "A9",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    29,
+    27
+   ],
+   "saetze": null
+  },
+  {
+   "id": "S37",
+   "nr": 37,
+   "runde": 14,
+   "feld": 1,
+   "zeit": "14:25",
+   "bis": "14:50",
+   "phase": "platz",
+   "titel": "Finale",
+   "heim": "A8",
+   "gast": "A5",
+   "schiri": "A6",
+   "heimText": null,
+   "gastText": null,
+   "schiriText": null,
+   "gewinnsaetze": 1,
+   "ergebnis": [
+    2,
+    0
+   ],
+   "saetze": null
+  }
+ ],
+ "tabellen": {
+  "A": {
+   "komplett": true,
+   "zeilen": [
+    {
+     "id": "A8",
+     "name": "VC Egg",
+     "sp": 8,
+     "s": 7,
+     "n": 1,
+     "bp": 202,
+     "bm": 133,
+     "platz": 1
+    },
+    {
+     "id": "A5",
+     "name": "SMS Nenzing",
+     "sp": 8,
+     "s": 6,
+     "n": 2,
+     "bp": 194,
+     "bm": 136,
+     "platz": 2
+    },
+    {
+     "id": "A6",
+     "name": "VC Montafon 1",
+     "sp": 8,
+     "s": 6,
+     "n": 2,
+     "bp": 187,
+     "bm": 115,
+     "platz": 3
+    },
+    {
+     "id": "A3",
+     "name": "VC Dornbirn Jungs",
+     "sp": 8,
+     "s": 5,
+     "n": 3,
+     "bp": 181,
+     "bm": 169,
+     "platz": 4
+    },
+    {
+     "id": "A4",
+     "name": "TS Hohenems",
+     "sp": 8,
+     "s": 5,
+     "n": 3,
+     "bp": 200,
+     "bm": 177,
+     "platz": 5
+    },
+    {
+     "id": "A9",
+     "name": "VC Wolfurt",
+     "sp": 8,
+     "s": 3,
+     "n": 5,
+     "bp": 156,
+     "bm": 170,
+     "platz": 6
+    },
+    {
+     "id": "A1",
+     "name": "VC Dornbirn 1",
+     "sp": 8,
+     "s": 2,
+     "n": 6,
+     "bp": 128,
+     "bm": 183,
+     "platz": 7
+    },
+    {
+     "id": "A7",
+     "name": "VC Montafon 2",
+     "sp": 8,
+     "s": 2,
+     "n": 6,
+     "bp": 118,
+     "bm": 192,
+     "platz": 8
+    },
+    {
+     "id": "A2",
+     "name": "VC Dornbirn 2",
+     "sp": 8,
+     "s": 0,
+     "n": 8,
+     "bp": 109,
+     "bm": 200,
+     "platz": 9
+    }
+   ]
+  }
+ },
+ "endstand": [
+  {
+   "platz": 1,
+   "team": "A8"
+  },
+  {
+   "platz": 2,
+   "team": "A5"
+  },
+  {
+   "platz": 3,
+   "team": "A6"
+  },
+  {
+   "platz": 4,
+   "team": "A3"
+  },
+  {
+   "platz": 5,
+   "team": "A4"
+  },
+  {
+   "platz": 6,
+   "team": "A9"
+  },
+  {
+   "platz": 7,
+   "team": "A1"
+  },
+  {
+   "platz": 8,
+   "team": "A7"
+  },
+  {
+   "platz": 9,
+   "team": "A2"
+  }
+ ]
+}
