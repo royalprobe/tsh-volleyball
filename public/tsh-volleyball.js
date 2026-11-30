@@ -165,6 +165,14 @@
     '@container (max-width:720px){.ak-raster{grid-template-columns:1fr}.ak-bild{max-width:420px;margin:0 auto}}',
     // Teamauswahl am PC in einer Reihe: Knöpfe teilen sich die Breite
     '@container (min-width:860px){.teamwahl{flex-wrap:nowrap;gap:5px}.teamwahl .pille{flex:1 1 auto;padding:7px 8px;text-align:center;font-size:.84em}}',
+    // Turniere unter den Spielen
+    '.turnier{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;margin:0 -8px;padding:8px;border-radius:10px;color:inherit;text-decoration:none;transition:background .15s}',
+    '.turnier:hover{background:var(--hell)}.turnier:focus-visible{outline:2px solid var(--akzent);outline-offset:2px}',
+    '.tu-name b{display:block;font-weight:800;color:var(--blau);line-height:1.25}.tu-name small{font-size:.8em;color:var(--grau)}',
+    '.tu-plaetze{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.9em;font-weight:600}.tu-plaetze>span{display:inline-flex;align-items:center;gap:7px}',
+    '.tu-plaetze i{flex:none;width:1.7em;height:1.7em;display:grid;place-items:center;border-radius:50%;font-style:normal;font-size:.85em;font-weight:800;color:#fff}.tu-plaetze .p1{background:#d4a017}.tu-plaetze .p2{background:#9ca3af}.tu-plaetze .p3{background:#b0703a}',
+    '.tu-mehr{display:inline-flex;align-items:center;gap:6px;margin-left:auto;font-size:.84em;font-weight:700;color:var(--blau)}.tu-mehr i{font-style:normal;font-size:1.4em;line-height:1}',
+    '@container (max-width:540px){.turnier{flex-direction:column;align-items:flex-start}.tu-mehr{margin-left:0}}',
     // Archiv: am PC alle Saisonen in einer Reihe, mittel 2 × 5, am Handy 2 Spalten
     '.pillen.archiv{display:grid !important;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;overflow:visible !important;margin:0;padding:0}',
     '.archiv .pille{text-align:center;padding:7px 4px;font-size:.84em}',
@@ -257,7 +265,7 @@
       + '</div>' + (team ? detailHtml(teamVon(team), inhalt) : kartenHtml()) + '</section>'
       + '<section class="abschnitt" id="spiele"><div class="a-kopf"><div><div class="t">Ergebnisse &amp; Termine' + (team ? ' · ' + h(teamVon(team).titel) : '') + '</div></div>'
       + (team ? kalenderHtml(teamVon(team)) : '') + '</div>'
-      + spieleHtml() + '</section>' + archivHtml(inhalt)
+      + spieleHtml() + turniereHtml(inhalt) + '</section>' + archivHtml(inhalt)
       + (inhalt.startseite ? '<a class="zurueck" href="' + h(inhalt.startseite) + '">' + PFEIL_ICON + 'Zur Turnerschaft Hohenems</a>' : '') + '</div>';
     p = wurzel.querySelector('.pillen');
     if (p) {
@@ -485,6 +493,16 @@
       + '<div class="ko-personen">' + (inhalt.personen || []).map(function (p) {
         return '<div class="ko-person"><span class="initialen">' + h(initialen(p.name)) + '</span><span><b>' + h(p.name) + '</b><small>' + h(p.rolle) + '</small></span></div>';
       }).join('') + '</div></div><div class="ko-knoepfe">' + knoepfe + '</div></div></section>';
+  }
+
+  // Eigene Turniere (inhalt.json „turniere“): bleiben unter den Spielen stehen, solange kein einzelnes Team gewählt ist
+  function turniereHtml(inhalt) {
+    if (team || !inhalt.turniere || !inhalt.turniere.length) return '';
+    return '<div class="kachel turniere"><div class="k-kopf">Turniere</div>' + inhalt.turniere.map(function (t) {
+      return '<a class="turnier" href="' + h(t.link) + '"><span class="tu-name"><b>' + h(t.titel) + '</b><small>' + h(t.datum) + '</small></span>'
+        + '<span class="tu-plaetze">' + (t.plaetze || []).map(function (p, i) { return '<span><i class="p' + (i + 1) + '">' + (i + 1) + '</i>' + h(p) + '</span>'; }).join('') + '</span>'
+        + '<span class="tu-mehr">Alle Ergebnisse<i aria-hidden="true">›</i></span></a>';
+    }).join('') + '</div>';
   }
 
   function archivHtml(inhalt) {

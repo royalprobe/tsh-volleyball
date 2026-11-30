@@ -88,6 +88,9 @@
       ]
     }
   ],
+  "turniere": [
+    { "titel": "U14-Turnier weiblich", "datum": "28. November 2026", "plaetze": ["VC Egg", "SMS Nenzing", "VC Montafon 1"], "link": "https://www.ts-hohenems.at/sparten/volleyball/u14-turnier" }
+  ],
   "archiv": [
     { "saison": "2025/2026", "link": "https://www.ts-hohenems.at/sparten/volleyball/saison-2025-2026-1/" },
     { "saison": "2024/2025", "link": "https://www.ts-hohenems.at/sparten/volleyball/saison-2024-2025/" },
