@@ -192,9 +192,11 @@
   }
 
   // Kopfbild und Menü von Jimdo auf dieser Seite ausblenden (turnier.json: jimdoKopfAusblenden); Fuß mit Impressum bleibt
+  // Im Jimdo-Bearbeitungsmodus (läuft auf …jimdo.com, angemeldet ist cstok gefüllt) nichts ausblenden, sonst fehlt „Navigation bearbeiten“
+  function jimdoBearbeiten() { return /(^|\.)jimdo\.com$/.test(location.hostname) || !!(window.jimdoData && window.jimdoData.cstok); }
   function jimdoKopf(d) {
     var id = 'tsh-turnier-jimdo-kopf', alt = document.getElementById(id);
-    if (!d.jimdoKopfAusblenden) { if (alt) alt.remove(); return; }
+    if (!d.jimdoKopfAusblenden || jimdoBearbeiten()) { if (alt) alt.remove(); return; }
     if (alt) return;
     var st = document.createElement('style');
     st.id = id;

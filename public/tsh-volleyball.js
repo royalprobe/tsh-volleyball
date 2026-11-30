@@ -599,9 +599,11 @@
 
   // Auf der Volleyball-Seite Kopfbild und Menü von Jimdo ausblenden – zurück geht es über den Link „Turnerschaft Hohenems“
   // im Widget. Fuß mit Impressum und Datenschutz bleibt. Schalter: inhalt.json → jimdoKopfAusblenden
+  // Im Jimdo-Bearbeitungsmodus (läuft auf …jimdo.com, angemeldet ist cstok gefüllt) nichts ausblenden, sonst fehlt „Navigation bearbeiten“
+  function jimdoBearbeiten() { return /(^|\.)jimdo\.com$/.test(location.hostname) || !!(window.jimdoData && window.jimdoData.cstok); }
   function jimdoKopf(inhalt) {
     var id = 'tsh-volleyball-jimdo-kopf', alt = document.getElementById(id);
-    if (!inhalt.jimdoKopfAusblenden) { if (alt) alt.remove(); return; }
+    if (!inhalt.jimdoKopfAusblenden || jimdoBearbeiten()) { if (alt) alt.remove(); return; }
     if (alt) return;
     var st = document.createElement('style');
     st.id = id;
